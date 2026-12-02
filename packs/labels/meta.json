@@ -4,9 +4,9 @@
         "name": "LG2 - 2",
         "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage-DEV",
         "remotePath": "packs/labels/b2d838af-63b9-49ef-96df-4c5cc4b96c4a.zip",
-        "version": "28a70787-1bfb-4a8d-80c8-2d72196f9da4",
+        "version": "a749aaaf-2f75-4d31-ab21-817bc873a875",
         "remoteDependencies": {
-            "templates": [],
+            "templates": null,
             "metaOptions": [
                 {
                     "id": "228181e8-d1e1-47bf-8113-c66e08c75721",
@@ -14,10 +14,10 @@
                     "remotePath": "packs/meta-options/456cf960-e5bb-4361-b6e7-8c9733bfc781.zip"
                 }
             ],
-            "dataBuckets": []
+            "dataBuckets": null
         },
         "itemsVersions": {
-            "7dece340-edf2-404a-98b1-915af8281808": "ae82686a-90e9-465a-bf33-44d2179fdc7a"
+            "7dece340-edf2-404a-98b1-915af8281808": "ff7d7fd8-1c1e-4f80-bcbd-4bfbffd9edaf"
         }
     },
     {
