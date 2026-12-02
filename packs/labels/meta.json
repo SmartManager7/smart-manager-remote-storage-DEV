@@ -1,16 +1,5 @@
 [
     {
-        "id": "0a30f970-b130-44bb-a052-f52e63a4dd20",
-        "name": "LINK TEST",
-        "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage-DEV",
-        "remotePath": "packs/labels/10f360e1-9908-4992-81b9-fed7c29bcce2.zip",
-        "version": "4acc4149-8d13-4887-8f8f-fa44a7f77dc7",
-        "remoteDependencies": null,
-        "itemsVersions": {
-            "9bc42cc7-b331-4e2f-b99f-6c18d96af7c1": "c315e9cb-c625-4af6-97e2-86af46e30f3a"
-        }
-    },
-    {
         "id": "f87f6f43-45be-4b01-9918-48a048e014a8",
         "name": "LG2 - 2",
         "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage-DEV",
@@ -29,17 +18,6 @@
         },
         "itemsVersions": {
             "7dece340-edf2-404a-98b1-915af8281808": "ae82686a-90e9-465a-bf33-44d2179fdc7a"
-        }
-    },
-    {
-        "id": "6cd31582-0066-4d0e-9904-14a06d4269dc",
-        "name": "Link test 2",
-        "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage-DEV",
-        "remotePath": "packs/labels/d2a603e0-dd31-4840-9fd3-8bf2694421c8.zip",
-        "version": "fb903cc0-a038-4f68-9952-e89a8ee622d9",
-        "remoteDependencies": null,
-        "itemsVersions": {
-            "07f484c2-2bcf-4ee9-9baf-5a28a3c2435f": "f8508d27-b80b-4ee5-9855-a7f86f71125f"
         }
     }
 ]
