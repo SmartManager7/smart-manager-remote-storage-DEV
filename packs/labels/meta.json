@@ -19,5 +19,16 @@
         "itemsVersions": {
             "7dece340-edf2-404a-98b1-915af8281808": "ae82686a-90e9-465a-bf33-44d2179fdc7a"
         }
+    },
+    {
+        "id": "6abfe5f9-0c33-4fd7-a32e-e6e4254752f7",
+        "name": "test lg",
+        "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage-DEV",
+        "remotePath": "packs/labels/bb1ad504-b8c1-4df6-b7c1-04f4bd8fcf46.zip",
+        "version": "5ff25915-0f54-40f0-903c-330e9cab7153",
+        "remoteDependencies": null,
+        "itemsVersions": {
+            "a2efaf2c-124d-45f6-a32c-effd6cd9bbdd": "8d91e5f7-596c-470a-931e-d001279b63af"
+        }
     }
 ]
