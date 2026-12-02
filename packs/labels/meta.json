@@ -30,5 +30,16 @@
         "itemsVersions": {
             "7dece340-edf2-404a-98b1-915af8281808": "ae82686a-90e9-465a-bf33-44d2179fdc7a"
         }
+    },
+    {
+        "id": "6cd31582-0066-4d0e-9904-14a06d4269dc",
+        "name": "Link test 2",
+        "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage-DEV",
+        "remotePath": "packs/labels/d2a603e0-dd31-4840-9fd3-8bf2694421c8.zip",
+        "version": "fb903cc0-a038-4f68-9952-e89a8ee622d9",
+        "remoteDependencies": null,
+        "itemsVersions": {
+            "07f484c2-2bcf-4ee9-9baf-5a28a3c2435f": "f8508d27-b80b-4ee5-9855-a7f86f71125f"
+        }
     }
 ]
