@@ -4,7 +4,7 @@
         "name": "MOG 1 - 2",
         "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage-DEV",
         "remotePath": "packs/meta-options/456cf960-e5bb-4361-b6e7-8c9733bfc781.zip",
-        "version": "c87d24b5-557f-4832-9f37-026c449fa163",
+        "version": "f2d5dd67-08e2-4c64-93e2-8b0886ee4289",
         "remoteDependencies": {
             "dataBuckets": [
                 {
@@ -20,7 +20,7 @@
             ]
         },
         "itemsVersions": {
-            "494fdd4e-15c7-4142-b641-ba1dfc28a239": "15255bd4-7c27-4f18-a46c-ee23b4fe31aa",
+            "494fdd4e-15c7-4142-b641-ba1dfc28a239": "136c5c1e-e73b-4019-8ef0-3e0b69e3e9f4",
             "931840d1-c580-46fe-a584-89e0a4a87283": "87b6c451-6b6c-4c87-8d32-d4d3092184bf",
             "c1d69032-e834-4555-a6c8-6a904acb8490": "6dcf03a1-b717-407d-932a-b9e08cf2acb6"
         }
