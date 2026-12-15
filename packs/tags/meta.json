@@ -8,5 +8,13 @@
         "itemsVersions": {
             "63": "7e6ae789-89e1-4de8-bb70-700f954f64d4"
         }
+    },
+    {
+        "id": "18e5abfb-c2f0-40d0-a5f2-d9079a269f1b",
+        "name": "ZZ Fix5",
+        "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage-DEV",
+        "remotePath": "packs/tags/e5d0b7b7-8a74-4dd5-b52e-aec6a7280e3f.zip",
+        "version": "907a6f56-47bc-462c-b29f-19ac197a6039",
+        "itemsVersions": {}
     }
 ]
