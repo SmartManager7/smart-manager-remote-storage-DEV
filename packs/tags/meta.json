@@ -4,9 +4,10 @@
         "name": "ZZ Tags A",
         "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage-DEV",
         "remotePath": "packs/tags/3feff3ab-a9ec-4253-847b-0d260a996a9f.zip",
-        "version": "334b91f5-c480-46a4-87f1-0f2e56178cd3",
+        "version": "0ab419ea-32ed-4d39-b765-27bdbaad5c9b",
         "itemsVersions": {
-            "ZZTA1": "31dc6e5d-5f35-4170-95c6-d0e6d2671de1"
+            "ZZTA1": "31dc6e5d-5f35-4170-95c6-d0e6d2671de1",
+            "ZZTA2": "792dfecd-e39b-4055-bf7c-bb509668d6b0"
         }
     },
     {
