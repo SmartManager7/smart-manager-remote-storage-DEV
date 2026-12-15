@@ -24,5 +24,16 @@
             "931840d1-c580-46fe-a584-89e0a4a87283": "87b6c451-6b6c-4c87-8d32-d4d3092184bf",
             "c1d69032-e834-4555-a6c8-6a904acb8490": "6dcf03a1-b717-407d-932a-b9e08cf2acb6"
         }
+    },
+    {
+        "id": "10df04c1-7275-44ec-981c-1fa4a4ea3708",
+        "name": "ZZ MOG",
+        "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage-DEV",
+        "remotePath": "packs/meta-options/b9d77e75-085d-4e59-a459-b8a2ee3cc228.zip",
+        "version": "564fa738-55c0-481e-8ac6-599070ceffda",
+        "remoteDependencies": null,
+        "itemsVersions": {
+            "2c69d215-8156-4e7d-9680-c8cb8b4e36d0": "9575f4ef-fd03-4206-8117-aebf51fa6349"
+        }
     }
 ]
